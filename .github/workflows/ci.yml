@@ -1,0 +1,15 @@
+name: C++17 Build, Test & Benchmark
+
+on: [push, pull_request]
+
+jobs:
+  build-and-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build & Run Unit Tests
+        run: |
+          make all
+          make test
+      - name: Run Compression & Autocomplete Benchmarks
+        run: ./bin/benchmark_suite

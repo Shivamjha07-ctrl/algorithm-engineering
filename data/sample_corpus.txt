@@ -1,0 +1,5 @@
+algorithm engineering combines theoretical computer science with practical software design
+algorithms for string matching include knuth morris pratt and prefix trie indexing
+compression algorithms such as huffman encoding lz77 sliding window and run length encoding reduce storage cost
+algorithm analysis measures time complexity space complexity and cache locality
+prefix trie autocomplete ranks frequent words quickly while kmp tracks user text history context
